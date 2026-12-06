@@ -1,0 +1,31 @@
+HappyMac itself is under the GNU General Public License version 3 or later
+(LICENSE). It uses the following software. Their licenses are in the
+"licenses" folder beside this file.
+
+
+Qt 6
+----
+Copyright (C) The Qt Company Ltd. and other contributors.
+
+HappyMac uses the Qt libraries (Qt Core, Qt Gui, Qt Widgets and the plugins
+they load) under the GNU Lesser General Public License version 3. You may view
+their licenses inside of licenses/LGPL-3.0.txt and licenses/GPL-3.0.txt.
+
+The Qt libraries bundled with this release are not modified. You may 
+replace them with your own build of a compatible Qt version. Qt's 
+source code is available from https://download.qt.io/ and
+https://code.qt.io/.
+
+
+GCC runtime libraries
+-------------------------------------
+libstdc++-6.dll and libgcc_s_seh-1.dll are part of GCC, under the GNU General
+Public License version 3 with the GCC Runtime Library Exception version 3.1
+You may view their licenses inside of licenses/GPL-3.0.txt and 
+licenses/GCC-RUNTIME-EXCEPTION.txt.
+
+
+mingw-w64 winpthreads
+-------------------------------------
+libwinpthread-1.dll is part of the mingw-w64 project; its license is in
+licenses/WINPTHREADS.txt.

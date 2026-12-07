@@ -1,0 +1,17 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="happymac_icon.ico">assets/happymac_icon.ico</file>
+        <file alias="happymac_ppc.png">assets/happymac_ppc.png</file>
+        <file alias="messages/warning_1.png">assets/messages/warning_1.png</file>
+        <file alias="messages/warning_2.png">assets/messages/warning_2.png</file>
+        <file alias="messages/welcome.png">assets/messages/welcome.png</file>
+        <file alias="icons/machine.png">assets/icons/machine.png</file>
+        <file alias="icons/display.png">assets/icons/display.png</file>
+        <file alias="icons/floppy_drives.png">assets/icons/floppy_drives.png</file>
+        <file alias="icons/hard_disks.png">assets/icons/hard_disks.png</file>
+        <file alias="icons/cd_rom_drives.png">assets/icons/cd_rom_drives.png</file>
+        <file alias="icons/machine_extensions.png">assets/icons/machine_extensions.png</file>
+        <file alias="icons/extra.png">assets/icons/extra.png</file>
+        <file alias="icons/experimental.png">assets/icons/experimental.png</file>
+        </qresource>
+</RCC>

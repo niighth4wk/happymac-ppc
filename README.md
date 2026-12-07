@@ -12,7 +12,7 @@
 ### What is HappyMac?
 HappyMac is a soon-to-be-fully-released **hardware-accurate** Macintosh emulator capable of emulating various PPC and 68k machines, this fork in particular, **HappyMac-PPC**, is a stripped down version capable of emulating a PowerPC 601 processor alongside the Power Macintosh 6100 machine model.
 ### Compatibility
-HappyMac supports computers utilizing the **x64** architecture running **Windows 10, version 1809**. While a Linux release does exist, it has not undergone further testing and the emulator may be unstable with some functions outright not working at all. To run it, a Linux distribution with **glibc 2.34 or later with support for Qt 6.2 and above** is required.
+HappyMac supports computers utilizing the **x64** architecture running **Windows 10, version 1809** or later. While a Linux release does exist, it has not undergone further testing and the emulator may be unstable with some functions outright not working at all. To run it, a Linux distribution with **glibc 2.34 or later with support for Qt 6.2 and above** is required.
 
 ## Installation
 HappyMac comes with precompiled binaries that you can download [here](https://github.com/niighth4wk/happymac-ppc/releases). Simply download the release of your choice, extract it, and run the `happymac` executable. Keep in mind this project does not provide any installation media, firmware, or any software to avoid copyright issues. You must provide them yourself.
@@ -24,7 +24,7 @@ Building requires CMake 3.21 or later, a C++20 compiler, such as GCC 13 or later
 
 **Windows:**
 
-Compiling on Windows requires the MSYS MinGW-w64 shell, or alternatively, WSL. Place the source code somewhere you are comfortable with and navigate to it. Run the following commands inside that folder:
+Compiling on Windows requires the MSYS2 MinGW-w64 shell. Place the source code somewhere you are comfortable with and navigate to it. Run the following commands inside that folder:
 ```
 cmake -S . -B build -G Ninja -DCMAKE_PREFIX_PATH=C:/Qt/6.8.3/mingw_64
 cmake --build build
@@ -42,7 +42,7 @@ If your distribution ships with an older version of GCC, it is recommended to in
 ```
 CXX=g++-13 CC=gcc-13 cmake -S . -B build -G Ninja -DCMAKE_PREFIX_PATH=$HOME/Qt/6.8.3/gcc_64
 ```
-If done correctly, the compiled binaries should appear in ``build/HappyMac``.
+If done correctly, the compiled binaries should appear in ``build/HappyMac`` on Windows, or ``build/happymac`` on Linux.
 
 ## Transparency and usage of AI
 Especially with today's generation, telling apart whether the code you see here is human-made or AI-generated could be quite difficult. Therefore it would make sense to mention that most of the code related to this project was co-developed with **Claude Opus 5.5**.

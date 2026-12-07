@@ -47,7 +47,7 @@ If done correctly, the compiled binaries should appear in ``build/HappyMac`` on 
 ## Transparency and usage of AI
 Especially with today's generation, telling apart whether the code you see here is human-made or AI-generated could be quite difficult. Therefore it would make sense to mention that most of the code related to this project was co-developed with **Claude Opus 5.5**.
 
-Due to this, I recommend you do not use this as reference for any other projects, despite a real human reviewing and code afterwards and guiding it with proper references, implementations, and concepts to work on, AI-generated code should never be trusted, and if anyone is willing to help rewrite the code with authentic human code, then that would be a good help.
+Due to this, I recommend you do not use this as reference for any other projects, despite a real human reviewing the code afterwards and guiding it with proper references, implementations, and concepts to work on, AI-generated code should never be trusted, and if anyone is willing to help rewrite the code with authentic human code, then that would be a good help.
 
 If you refuse to use this application due to the sole factor that AI was used during development, then I won't blame you, I respect your opinion, and I reckon you search for another emulator for your needs. This is simply just a passion project of mine that I never thought would get this large, and at first, never thought of releasing it in the first place.
 ## License

@@ -1,4 +1,7 @@
 # HappyMac-PPC
+> [!NOTE]
+> This fork has been deprecated and is no longer being maintained, and further PPC development has been moved to the main project. You may check it out [here](https://github.com/niighth4wk/happymac).
+
 <p align="center">
   <img src="images/demo.png" width="350" alt="HappyMac running Copland D9 on the Power Macintosh 6100">
 </p>
